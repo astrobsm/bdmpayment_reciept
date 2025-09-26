@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MDCAN Conference Receipt Generator</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <img src="assets/mdcan-logo.png" alt="MDCAN Logo" class="logo" id="logo">
+            <h1>MDCAN 14th Biennial Delegates' Meeting and Scientific Conference</h1>
+            <h2>Receipt Generator</h2>
+        </header>
+
+        <main class="main">
+            <form id="receiptForm" class="form">
+                <div class="form-group">
+                    <label for="participantName">Participant Name *</label>
+                    <input type="text" id="participantName" name="participantName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="institution">Institution *</label>
+                    <input type="text" id="institution" name="institution" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="amount">Payment Amount (NGN) *</label>
+                    <input type="number" id="amount" name="amount" step="0.01" min="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="paymentDate">Payment Date</label>
+                    <input type="date" id="paymentDate" name="paymentDate">
+                </div>
+
+                <div class="form-group">
+                    <label for="paymentMethod">Payment Method</label>
+                    <select id="paymentMethod" name="paymentMethod">
+                        <option value="Bank Transfer">Bank Transfer</option>
+                        <option value="Cash">Cash</option>
+                        <option value="Online Payment">Online Payment</option>
+                        <option value="Cheque">Cheque</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="generate-btn">Generate Receipt</button>
+            </form>
+
+            <div id="previewSection" class="preview-section" style="display: none;">
+                <h3>Receipt Preview</h3>
+                <div id="receiptPreview" class="receipt-preview"></div>
+                <div class="button-group">
+                    <button id="downloadPDF" class="download-btn">Download as PDF</button>
+                    <button id="editReceipt" class="edit-btn">Edit Receipt</button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Medical and Dental Consultants Association of Nigeria (MDCAN)</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
