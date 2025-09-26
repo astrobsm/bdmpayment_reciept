@@ -1,14 +1,29 @@
 # MDCAN Conference Receipt Generator
 
-A mobile-first web application for generating payment receipts for the MDCAN 14th Biennial Delegates' Meeting and Scientific Conference.
+🌐 **Live Application**: [https://astrobsm.github.io/bdmpayment_reciept/](https://astrobsm.github.io/bdmpayment_reciept/)
 
-## Features
+A professional mobile-first web application for generating payment receipts for the MDCAN 14th Biennial Delegates' Meeting and Scientific Conference.
 
-- **Mobile-First Design**: Optimized for mobile devices with responsive layout
-- **Receipt Generation**: Create professional payment receipts with conference branding
-- **PDF Export**: Download receipts as PDF files with proper formatting
-- **Form Validation**: Comprehensive input validation for data integrity
-- **Professional Styling**: Clean, modern interface with MDCAN branding
+**Conference Details:**
+- **Date:** 1st - 6th September 2025
+- **Venue:** Multipurpose Hall, International Conference Center, Enugu
+
+## 🚀 Quick Start
+
+**Access the live application**: [https://astrobsm.github.io/bdmpayment_reciept/](https://astrobsm.github.io/bdmpayment_reciept/)
+
+1. Fill in participant details
+2. Enter payment amount  
+3. Generate and preview receipt
+4. Download as professional PDF
+
+## ✨ Features
+
+- **📱 Mobile-First Design**: Optimized for all devices
+- **🖼️ Logo Integration**: MDCAN branding in all receipts
+- **📄 PDF Export**: Professional receipt generation
+- **✅ Form Validation**: Comprehensive input validation
+- **🎨 Professional Styling**: Clean, modern interface
 
 ## How to Use
 

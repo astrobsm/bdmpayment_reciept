@@ -111,6 +111,8 @@ class ReceiptGenerator {
                 <img src="assets/mdcan-logo.png" alt="MDCAN Logo" class="receipt-logo" onerror="this.style.display='none'">
                 <div class="receipt-title">MEDICAL AND DENTAL CONSULTANTS ASSOCIATION OF NIGERIA (MDCAN)</div>
                 <div class="receipt-subtitle">14th Biennial Delegates' Meeting and Scientific Conference</div>
+                <div class="receipt-subtitle">1st - 6th September 2025</div>
+                <div class="receipt-subtitle">Multipurpose Hall, International Conference Center, Enugu</div>
                 <div class="receipt-subtitle">PAYMENT RECEIPT</div>
             </div>
             
@@ -201,9 +203,15 @@ class ReceiptGenerator {
             doc.setFontSize(14);
             doc.text('14th Biennial Delegates\' Meeting and Scientific Conference', 105, headerStartY + 25, { align: 'center' });
             
+            doc.setFontSize(12);
+            doc.setFont('helvetica', 'normal');
+            doc.text('1st - 6th September 2025', 105, headerStartY + 35, { align: 'center' });
+            doc.text('Multipurpose Hall, International Conference Center, Enugu', 105, headerStartY + 45, { align: 'center' });
+            
             doc.setFontSize(18);
+            doc.setFont('helvetica', 'bold');
             doc.setTextColor(44, 90, 160);
-            doc.text('PAYMENT RECEIPT', 105, headerStartY + 40, { align: 'center' });
+            doc.text('PAYMENT RECEIPT', 105, headerStartY + 60, { align: 'center' });
             
             // Reset color
             doc.setTextColor(0, 0, 0);
@@ -212,7 +220,7 @@ class ReceiptGenerator {
             doc.setFontSize(12);
             doc.setFont('helvetica', 'normal');
             
-            let yPosition = logoData ? 115 : 95;
+            let yPosition = logoData ? 135 : 115;
             const lineHeight = 8;
             
             // Receipt information

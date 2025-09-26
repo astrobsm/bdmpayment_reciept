@@ -48,6 +48,23 @@ body {
     font-weight: 600;
 }
 
+.conference-details,
+.conference-venue {
+    font-size: 0.95rem;
+    margin: 5px 0;
+    opacity: 0.95;
+    font-weight: 500;
+}
+
+.conference-details {
+    color: #f0f8ff;
+}
+
+.conference-venue {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
 .header h2 {
     font-size: 1.1rem;
     font-weight: 400;
@@ -284,6 +301,11 @@ body {
         font-size: 1.8rem;
     }
     
+    .conference-details,
+    .conference-venue {
+        font-size: 1.1rem;
+    }
+    
     .header h2 {
         font-size: 1.3rem;
     }
@@ -313,6 +335,11 @@ body {
     
     .header h1 {
         font-size: 2rem;
+    }
+    
+    .conference-details,
+    .conference-venue {
+        font-size: 1.2rem;
     }
     
     .header h2 {
